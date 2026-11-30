@@ -1,0 +1,33 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment and secrets (only *.example is committed)
+.env
+.env.*
+!.env.example
+!.env.*.example
+/auth.json
+/docker/gcs
+
+# Frontend build
+/public/build
+/public/css/filament
+/public/hot
+/public/js/filament
+/public/fonts-manifest.dev.json
+/public/fonts/filament
+/public/storage
+
+# Runtime
+/storage/pail
+
+# Tests
+/.phpunit.cache
+.phpunit.result.cache
+
+# IDE and local settings
+/.idea
+/.claude/Makefile.local
+/.claude/settings.local.json
+
